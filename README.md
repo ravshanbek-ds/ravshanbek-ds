@@ -10,4 +10,4 @@ print([hit.text for hit in finditer(cities, "qoqon", loose=True)])
 # ['Qo‘qon', 'Қўқон']
 ```
 
-[Try it in Colab](https://colab.research.google.com/github/ravshanbek-ds/uzmatch/blob/main/examples/quickstart.ipynb) · [O‘zbekcha qo‘llanma](https://github.com/ravshanbek-ds/uzmatch/blob/main/README.uz.md) · [Share a spelling example](https://github.com/ravshanbek-ds/uzmatch/issues/new?template=matching.md)
+[Live demo](https://ravshanbek-ds.github.io/uzmatch/#en) · [O‘zbekcha demo](https://ravshanbek-ds.github.io/uzmatch/) · [Try it in Colab](https://colab.research.google.com/github/ravshanbek-ds/uzmatch/blob/main/examples/quickstart.ipynb) · [O‘zbekcha qo‘llanma](https://github.com/ravshanbek-ds/uzmatch/blob/main/README.uz.md) · [Share a spelling example](https://github.com/ravshanbek-ds/uzmatch/issues/new?template=matching.md)
