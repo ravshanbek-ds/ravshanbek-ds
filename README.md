@@ -2,6 +2,12 @@
 
 Type `qoqon` and find both **Qo‘qon** and **Қўқон**. UzMatch searches Uzbek Latin and Cyrillic text, keeps the original spelling and gives you the exact positions to highlight.
 
+Install [UzMatch from PyPI](https://pypi.org/project/uzmatch/) on Python 3.10 or newer.
+
+```sh
+pip install uzmatch
+```
+
 ```python
 from uzmatch import finditer
 
