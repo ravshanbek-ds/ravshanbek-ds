@@ -20,6 +20,6 @@ print([hit.text for hit in finditer(cities, "qoqon", loose=True)])
 
 ### Help improve Uzbek search
 
-[Pick a first issue](https://github.com/ravshanbek-ds/uzmatch/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22) in Python, documentation or the browser demo. Try a [mixed-script CLI test](https://github.com/ravshanbek-ds/uzmatch/issues/34) or [help users restore their own text after trying a sample](https://github.com/ravshanbek-ds/uzmatch/issues/14). Questions are welcome in Uzbek and English.
+[Pick a first issue](https://github.com/ravshanbek-ds/uzmatch/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22) in Python, documentation or the browser demo. Try a [test for repeated apostrophes](https://github.com/ravshanbek-ds/uzmatch/issues/19) or [help users restore their own text after trying a sample](https://github.com/ravshanbek-ds/uzmatch/issues/14). Questions are welcome in Uzbek and English.
 
 **[UzMatch 0.3.0](https://pypi.org/project/uzmatch/0.3.0/)** · `oʻzbekiston` deb qidirsangiz, `Ўзбекистон`, `O‘zbekiston` va `Özbekiston` topiladi. `--count` barcha mosliklarni sanaydi. [Birinchi vazifangizni tanlang](https://github.com/ravshanbek-ds/uzmatch/issues?q=is%3Aopen%20is%3Aissue%20label%3A%22good%20first%20issue%22%20no%3Aassignee%20comments%3A0). Savolingizni oʻzbekcha yozishingiz mumkin.
