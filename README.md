@@ -2,10 +2,10 @@
 
 Type `qoqon` and find both **Qo‘qon** and **Қўқон**. UzMatch searches Uzbek Latin and Cyrillic text, keeps the original spelling and gives you the exact positions to highlight.
 
-Install [UzMatch from PyPI](https://pypi.org/project/uzmatch/) on Python 3.10 or newer.
+**[UzMatch 0.3.0](https://pypi.org/project/uzmatch/0.3.0/)** · One query for `oʻzbekiston` finds `Ўзбекистон`, `O‘zbekiston` and `Özbekiston`. Use `--count` to count matches across lines. [Find a first task](https://github.com/ravshanbek-ds/uzmatch/issues?q=is%3Aopen%20is%3Aissue%20label%3A%22good%20first%20issue%22%20no%3Aassignee%20comments%3A0) or [read the contribution guide](https://github.com/ravshanbek-ds/uzmatch/blob/main/CONTRIBUTING.md).
 
 ```sh
-pip install uzmatch
+python -m pip install -U uzmatch
 ```
 
 ```python
@@ -20,6 +20,6 @@ print([hit.text for hit in finditer(cities, "qoqon", loose=True)])
 
 ### Help improve Uzbek search
 
-[Pick a first issue](https://github.com/ravshanbek-ds/uzmatch/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22) in Python, documentation or the browser demo. Try a [Unicode test](https://github.com/ravshanbek-ds/uzmatch/issues/9) or [help users restore their own text after trying a sample](https://github.com/ravshanbek-ds/uzmatch/issues/14). Questions are welcome in Uzbek and English.
+[Pick a first issue](https://github.com/ravshanbek-ds/uzmatch/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22) in Python, documentation or the browser demo. Try a [mixed-script CLI test](https://github.com/ravshanbek-ds/uzmatch/issues/34) or [help users restore their own text after trying a sample](https://github.com/ravshanbek-ds/uzmatch/issues/14). Questions are welcome in Uzbek and English.
 
-**Birinchi PR uchun** [vazifa tanlang](https://github.com/ravshanbek-ds/uzmatch/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22). Savolingizni oʻzbekcha yozishingiz mumkin.
+**[UzMatch 0.3.0](https://pypi.org/project/uzmatch/0.3.0/)** · `oʻzbekiston` deb qidirsangiz, `Ўзбекистон`, `O‘zbekiston` va `Özbekiston` topiladi. `--count` barcha mosliklarni sanaydi. [Birinchi vazifangizni tanlang](https://github.com/ravshanbek-ds/uzmatch/issues?q=is%3Aopen%20is%3Aissue%20label%3A%22good%20first%20issue%22%20no%3Aassignee%20comments%3A0). Savolingizni oʻzbekcha yozishingiz mumkin.
